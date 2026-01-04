@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Performance Prediction</h2>
+
+    <form action="/predict" method="post">
+        <label>Weekly Self Study Hours</label>
+        <input type="number" name="weekly_self_study_hours" required>
+
+        <label>Attendance Percentage</label>
+        <input type="number" name="attendance_percentage" required>
+
+        <label>Class Participation (0-10)</label>
+        <input type="number" name="class_participation" required>
+
+        <label>Total Score</label>
+        <input type="number" name="total_score" required>
+
+        <button type="submit">Predict Performance</button>
+    </form>
+</div>
+
+</body>
+</html>
